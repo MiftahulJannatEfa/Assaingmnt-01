@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eduport - The Best Kindergarten</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Heebo -->
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg py-4">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <i class="fa-solid fa-e text-dark fs-3 position-relative">
+                    <i class="fa-solid fa-graduation-cap position-absolute text-orange icon-grad-cap"></i>
+                </i>
+                <span class="fw-bold fs-4 text-dark mb-0 logo-text">Eduport</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto fw-medium gap-lg-3">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-primary active" href="#" role="button"
+                            data-bs-toggle="dropdown">Demos</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-dark" href="#" role="button"
+                            data-bs-toggle="dropdown">Pages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="#">Course</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="#">Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <a href="#" class="btn btn-dark text-white rounded-2 px-4 py-2 fw-medium btn-sign-in"><i
+                            class="fa-solid fa-power-off me-2 fs-6"></i>Sign In</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section position-relative pt-4 pb-5 overflow-hidden">
+        <div class="container position-relative z-3">
+
+            <div class="row justify-content-center mb-4">
+                <div class="col-12 text-center">
+                    <span class="badge bg-dark rounded-1 px-3 py-2 fw-normal mb-4 fs-6 label-location">
+                        <i class="fa-solid fa-building me-1"></i> St Joseph, Eugene, Oregon, USA
+                    </span>
+
+                    <h1 class="display-3 fw-bold text-dark mb-3 hero-title lh-sm">
+                        The Best kindergarten You<br>Can Get
+                    </h1>
+
+                    <p class="text-muted mb-5 hero-subtitle mx-auto">
+                        The best cost-efficient choice for parents looking for high-quality education,
+                        Dedicated<br>Timetabled Lessons Offered with qualified Staff.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Left and Right Images are positioned absolutely relative to container -->
+            <!-- Left Side Images -->
+            <div class="position-absolute start-0 top-50 translate-middle-y d-none d-xl-block"
+                style="margin-left: -50px; z-index: -1;">
+                <div class="position-relative">
+                    <img src="rocket_illustration_1778341147629.png" class="position-absolute rocket-anim"
+                        style="width: 150px; bottom: 30px; left: -100px; z-index: 2;" alt="Rocket">
+                    <div class="house-shape house-left d-flex justify-content-center align-items-end">
+                        <img src="girl_student_1778340848702.png" class="student-img girl-img" alt="Girl Student">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side Images -->
+            <div class="position-absolute end-0 top-50 translate-middle-y d-none d-xl-block"
+                style="margin-right: -30px; z-index: -1;">
+                <div class="position-relative">
+                    <i class="fa-regular fa-lightbulb position-absolute text-warning icon-bulb fs-2"></i>
+                    <div class="house-shape house-right d-flex justify-content-center align-items-end">
+                        <img src="boy_student_1778340863332.png" class="student-img boy-img" alt="Boy Student">
+                    </div>
+                    <!-- Decorative paper plane path -->
+                    <div class="position-absolute paper-plane-deco">
+                        <svg width="250" height="150" viewBox="0 0 250 150" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10,130 C30,140 100,160 150,110 C180,80 200,50 240,40" stroke="#6f42c1"
+                                stroke-width="2" stroke-dasharray="6,6" fill="none" />
+                            <path d="M230,50 L250,35 L235,30 Z" fill="none" stroke="#6f42c1" stroke-width="2" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats and CTA Center -->
+            <div class="row justify-content-center position-relative z-3">
+                <div class="col-lg-8">
+                    <div class="d-flex justify-content-center flex-wrap gap-4 mb-5">
+                        <!-- Stat 1 -->
+                        <div class="stat-card d-flex align-items-center bg-transparent border-0 gap-3">
+                            <div
+                                class="stat-icon text-info bg-white shadow-sm rounded-circle d-flex align-items-center justify-content-center fs-5">
+                                <i class="fa-solid fa-user-graduate"></i>
+                            </div>
+                            <div class="text-start">
+                                <h4 class="fw-bold mb-0 text-dark">1K</h4>
+                                <span class="text-muted small">Total Students</span>
+                            </div>
+                        </div>
+
+                        <!-- Stat 2 -->
+                        <div class="stat-card d-flex align-items-center bg-transparent border-0 gap-3">
+                            <div
+                                class="stat-icon text-purple bg-white shadow-sm rounded-circle d-flex align-items-center justify-content-center fs-5">
+                                <i class="fa-solid fa-chalkboard-user"></i>
+                            </div>
+                            <div class="text-start">
+                                <h4 class="fw-bold mb-0 text-dark">105</h4>
+                                <span class="text-muted small">Total Instructors</span>
+                            </div>
+                        </div>
+
+                        <!-- Stat 3 -->
+                        <div class="stat-card d-flex align-items-center bg-transparent border-0 gap-3">
+                            <div
+                                class="stat-icon text-danger bg-white shadow-sm rounded-circle d-flex align-items-center justify-content-center fs-5">
+                                <i class="fa-solid fa-shapes"></i>
+                            </div>
+                            <div class="text-start">
+                                <h4 class="fw-bold mb-0 text-dark">2K+</h4>
+                                <span class="text-muted small">Total Activities</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Book now and Rating -->
+                    <div class="d-flex align-items-center justify-content-center gap-4 pt-2">
+                        <a href="#" class="btn btn-book-now fw-bold px-4 py-2 rounded-2">Book now</a>
+                        <div class="d-flex align-items-center text-start gap-2">
+                            <span class="fs-2 fw-bold text-dark lh-1">4.5</span>
+                            <div class="d-flex flex-column lh-1">
+                                <div class="text-warning mb-1 stars-rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star-half-stroke"></i>
+                                </div>
+                                <span class="text-muted rating-text">Students Love Us!</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom right pencil -->
+        <i class="fa-solid fa-pencil position-absolute text-info opacity-75 fs-4"
+            style="bottom: 30px; right: 5%; transform: rotate(135deg);"></i>
+    </section>
+
+    <!-- Care and Confidence Section -->
+    <section class="care-section py-5 mt-5 position-relative bg-white">
+        <div class="container position-relative z-3">
+            <div class="row align-items-center mb-5 pb-4">
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold text-dark lh-sm mb-0" style="letter-spacing: -1px;">
+                        How we care for our students and build their confidence
+                    </h2>
+                </div>
+                <div class="col-lg-5 offset-lg-1 mt-4 mt-lg-0">
+                    <p class="text-muted mb-4 fs-6">
+                        Speedily say has suitable disposal add boy. On forth doubt miles of child. Exercise joy man
+                        children rejoiced.
+                    </p>
+                    <a href="#" class="btn btn-warning fw-bold px-4 py-2 rounded-2 text-dark border-0 shadow-sm"
+                        style="background-color: #ffc107;">Contact Us</a>
+                </div>
+            </div>
+
+            <div class="row position-relative pt-2">
+                <!-- Connectors (Arrows) -->
+                <div class="position-absolute w-100 h-100 top-0 start-0 pointer-events-none d-none d-lg-block"
+                    style="z-index: 0;">
+                    <!-- Arrow 1 (Left to Center) -->
+                    <svg class="position-absolute" style="left: 26%; top: 10%; width: 15%; overflow: visible;"
+                        viewBox="0 0 100 50">
+                        <path d="M0,50 Q50,-30 100,45" fill="none" stroke="#adb5bd" stroke-width="1.5" />
+                        <path d="M90,30 L100,45 L85,45" fill="none" stroke="#adb5bd" stroke-width="1.5" />
+                    </svg>
+                    <!-- Arrow 2 (Center to Right) -->
+                    <svg class="position-absolute" style="left: 59%; top: 60%; width: 15%; overflow: visible;"
+                        viewBox="0 0 100 50">
+                        <path d="M0,0 Q50,80 100,-5" fill="none" stroke="#adb5bd" stroke-width="1.5" />
+                        <path d="M88,5 L100,-5 L95,8" fill="none" stroke="#adb5bd" stroke-width="1.5" />
+                    </svg>
+                </div>
+
+                <!-- Feature 1 -->
+                <div class="col-md-4 text-center mb-5 mb-md-0 position-relative z-1">
+                    <div class="feature-icon bg-white rounded-circle shadow-sm mx-auto mb-4 d-flex align-items-center justify-content-center p-3 border"
+                        style="width: 140px; height: 140px; border-color: #f8f9fa !important;">
+                        <img src="icon_care_1778343154786.png" class="img-fluid rounded-circle" alt="Care about kids"
+                            style="mix-blend-mode: multiply;">
+                    </div>
+                    <h4 class="fw-bold text-dark mb-3">We care about kids</h4>
+                    <p class="text-muted small mx-auto lh-lg" style="max-width: 250px;">
+                        Man children rejoiced. Yet uncommonly his ten who diminution astonished.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="col-md-4 text-center mb-5 mb-md-0 position-relative z-1" style="margin-top: 50px;">
+                    <div class="feature-icon bg-white rounded-circle shadow-sm mx-auto mb-4 d-flex align-items-center justify-content-center p-3 border"
+                        style="width: 140px; height: 140px; border-color: #f8f9fa !important;">
+                        <img src="icon_learn_1778343285930.png" class="img-fluid rounded-circle" alt="Building learners"
+                            style="mix-blend-mode: multiply;">
+                    </div>
+                    <h4 class="fw-bold text-dark mb-3">Building life-long learners</h4>
+                    <p class="text-muted small mx-auto lh-lg" style="max-width: 250px;">
+                        Who diminution astonished. Yet uncommonly his ten who diminution astonished.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="col-md-4 text-center position-relative z-1">
+                    <div class="feature-icon bg-white rounded-circle shadow-sm mx-auto mb-4 d-flex align-items-center justify-content-center p-3 border"
+                        style="width: 140px; height: 140px; border-color: #f8f9fa !important;">
+                        <img src="icon_help_1778343376112.png" class="img-fluid rounded-circle" alt="Helping students"
+                            style="mix-blend-mode: multiply;">
+                    </div>
+                    <h4 class="fw-bold text-dark mb-3">Helping struggling students</h4>
+                    <p class="text-muted small mx-auto lh-lg" style="max-width: 250px;">
+                        Man children rejoiced. Yet uncommonly his ten who diminution astonished.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Background Decorations -->
+        <div class="position-absolute d-none d-xl-block pointer-events-none"
+            style="top: -20px; left: 5%; opacity: 0.6;">
+            <i class="fa-solid fa-earth-americas text-success fs-1"></i>
+        </div>
+        <div class="position-absolute d-none d-xl-block pointer-events-none" style="top: 40%; left: 3%; opacity: 0.6;">
+            <i class="fa-solid fa-flask text-warning fs-2"></i>
+        </div>
+        <div class="position-absolute d-none d-xl-block pointer-events-none" style="top: 30%; right: 5%; opacity: 0.6;">
+            <i class="fa-solid fa-apple-whole text-danger fs-1"></i>
+        </div>
+    </section>
+
+    <!-- Courses We Offer Section -->
+    <section class="courses-section py-5 position-relative" style="background-color: #f7f9fb;">
+        <!-- Wavy Background Line -->
+        <svg class="position-absolute top-0 start-0 w-100 pointer-events-none opacity-50 d-none d-md-block"
+            viewBox="0 0 1440 320" style="z-index: 0; height: 100%;">
+            <path fill="none" stroke="#fd7e14" stroke-width="1.5" d="M-10,30 Q250,50 400,180 T1000,170" />
+        </svg>
+
+        <div class="container position-relative z-3 pt-5 pb-4">
+            <div class="row mb-5">
+                <div class="col-12 text-start">
+                    <h2 class="display-6 fw-bold text-dark mb-2" style="letter-spacing: -1px;">Courses We Offer</h2>
+                    <p class="text-muted">Perceived end knowledge certainly day sweetness why cordially</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Course Card 1: Preschool -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 p-4 text-center rounded-3 course-card"
+                        style="transition: transform 0.3s ease;">
+                        <div class="icon-wrapper mx-auto mb-4 position-relative" style="width: 80px; height: 80px;">
+                            <i class="fa-solid fa-cube text-danger fs-1 position-absolute"
+                                style="top: 10px; left: 15px; transform: rotate(-10deg);"></i>
+                            <i class="fa-solid fa-cube text-info fs-2 position-absolute"
+                                style="bottom: 10px; left: 5px; transform: rotate(15deg);"></i>
+                            <i class="fa-solid fa-cube text-warning fs-1 position-absolute"
+                                style="top: 25px; right: 10px; transform: rotate(5deg);"></i>
+                            <span class="position-absolute text-white fw-bold"
+                                style="top: 17px; left: 24px; font-size: 14px; z-index: 2;">A</span>
+                            <span class="position-absolute text-white fw-bold"
+                                style="bottom: 15px; left: 10px; font-size: 12px; z-index: 2;">B</span>
+                            <span class="position-absolute text-white fw-bold"
+                                style="top: 31px; right: 18px; font-size: 14px; z-index: 2;">C</span>
+                        </div>
+                        <h5 class="fw-bold text-dark mb-3">Preschool</h5>
+                        <p class="text-muted small mb-4 flex-grow-1 lh-lg">
+                            Man children rejoiced. Yet uncommonly his ten.
+                        </p>
+                        <div class="text-muted small fw-medium mt-auto border-top pt-3">
+                            5 Course
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 2: Nursery -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 p-4 text-center rounded-3 course-card"
+                        style="transition: transform 0.3s ease;">
+                        <div class="icon-wrapper mx-auto mb-4 position-relative d-flex align-items-center justify-content-center"
+                            style="width: 80px; height: 80px;">
+                            <i class="fa-solid fa-cubes-stacked text-primary fs-1"></i>
+                            <i class="fa-solid fa-puzzle-piece text-warning fs-3 position-absolute"
+                                style="top: 0; right: 0;"></i>
+                        </div>
+                        <h5 class="fw-bold text-dark mb-3">Nursery</h5>
+                        <p class="text-muted small mb-4 flex-grow-1 lh-lg">
+                            Children rejoiced. Yet uncommonly his ten. certainly da...
+                        </p>
+                        <div class="text-muted small fw-medium mt-auto border-top pt-3">
+                            8 Course
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 3: Sports -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 p-4 text-center rounded-3 course-card"
+                        style="transition: transform 0.3s ease;">
+                        <div class="icon-wrapper mx-auto mb-4 position-relative d-flex align-items-center justify-content-center"
+                            style="width: 80px; height: 80px;">
+                            <i class="fa-solid fa-basketball text-danger fs-1 opacity-75 position-absolute"
+                                style="left: 10px; z-index: 1;"></i>
+                            <i class="fa-regular fa-futbol text-dark fs-2 position-absolute bg-white rounded-circle"
+                                style="right: 15px; bottom: 15px; z-index: 2;"></i>
+                            <i class="fa-solid fa-baseball text-warning fs-5 position-absolute"
+                                style="left: 0px; bottom: 20px;"></i>
+                        </div>
+                        <h5 class="fw-bold text-dark mb-3">Sports</h5>
+                        <p class="text-muted small mb-4 flex-grow-1 lh-lg">
+                            Yet uncommonly his ten. certainly day sweetness why cordially
+                        </p>
+                        <div class="text-muted small fw-medium mt-auto border-top pt-3">
+                            6 Course
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 4: Music -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 p-4 text-center rounded-3 course-card"
+                        style="transition: transform 0.3s ease;">
+                        <div class="icon-wrapper mx-auto mb-4 position-relative d-flex align-items-center justify-content-center"
+                            style="width: 80px; height: 80px;">
+                            <i class="fa-solid fa-music text-danger fs-1"></i>
+                            <i class="fa-solid fa-star text-warning fs-5 position-absolute"
+                                style="top: 10px; left: 10px;"></i>
+                            <i class="fa-solid fa-heart text-primary fs-5 position-absolute"
+                                style="bottom: 10px; right: 10px;"></i>
+                        </div>
+                        <h5 class="fw-bold text-dark mb-3">Music</h5>
+                        <p class="text-muted small mb-4 flex-grow-1 lh-lg">
+                            Certainly day sweetness why cordial Man children rejoiced. Ye...
+                        </p>
+                        <div class="text-muted small fw-medium mt-auto border-top pt-3">
+                            7 Course
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorations -->
+        <div class="position-absolute bottom-0 start-0 ms-5 d-none d-lg-block pointer-events-none opacity-75"
+            style="margin-bottom: -30px;">
+            <svg width="200" height="100" viewBox="0 0 200 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10,80 Q30,90 80,60 T150,30" stroke="#20c997" stroke-width="2" stroke-dasharray="4,4"
+                    fill="none" />
+                <path d="M150,30 L160,20 L155,35 Z" fill="none" stroke="#20c997" stroke-width="2" />
+            </svg>
+        </div>
+
+        <div class="position-absolute bottom-0 end-0 me-0 pointer-events-none d-none d-lg-block"
+            style="width: 250px; transform: translateY(15%); z-index: 1;">
+            <img src="rocket_illustration_1778341147629.png" class="img-fluid" alt="Rocket"
+                style="mix-blend-mode: multiply; transform: rotate(35deg) scale(0.9);">
+        </div>
+    </section>
+
+    <!-- Our Lovely Movements Section -->
+    <section class="movements-section py-5 bg-white">
+        <div class="container pt-5 pb-4">
+            <div class="row mb-5">
+                <div class="col-12 text-start">
+                    <h2 class="display-6 fw-bold text-dark mb-2" style="letter-spacing: -1px;">Our Lovely Movements</h2>
+                    <p class="text-muted">Perceived end knowledge certainly day sweetness why cordially</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Column 1 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="overflow-hidden rounded-3 mb-4 shadow-sm" style="height: 400px;">
+                        <img src="https://picsum.photos/seed/k1/400/600" class="img-fluid w-100 h-100 object-fit-cover hover-zoom" alt="Movement 1">
+                    </div>
+                    <div class="overflow-hidden rounded-3 mb-4 shadow-sm" style="height: 200px;">
+                        <img src="https://picsum.photos/seed/k2/400/300" class="img-fluid w-100 h-100 object-fit-cover hover-zoom" alt="Movement 2">
+                    </div>
+                </div>
+                <!-- Column 2 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="overflow-hidden rounded-3 mb-4 shadow-sm" style="height: 300px;">
+                        <img src="https://picsum.photos/seed/k3/400/400" class="img-fluid w-100 h-100 object-fit-cover hover-zoom" alt="Movement 3">
+                    </div>
+                    <div class="overflow-hidden rounded-3 mb-4 shadow-sm" style="height: 300px;">
+                        <img src="https://picsum.photos/seed/k4/400/600" class="img-fluid w-100 h-100 object-fit-cover hover-zoom" alt="Movement 4">
+                    </div>
+                </div>
+                <!-- Column 3 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="overflow-hidden rounded-3 mb-4 shadow-sm" style="height: 450px;">
+                        <img src="https://picsum.photos/seed/k5/400/700" class="img-fluid w-100 h-100 object-fit-cover hover-zoom" alt="Movement 5">
+                    </div>
+                    <div class="overflow-hidden rounded-3 mb-4 shadow-sm" style="height: 150px;">
+                        <img src="https://picsum.photos/seed/k6/400/300" class="img-fluid w-100 h-100 object-fit-cover hover-zoom" alt="Movement 6">
+                    </div>
+                </div>
+                <!-- Column 4 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="overflow-hidden rounded-3 mb-4 shadow-sm" style="height: 250px;">
+                        <img src="https://picsum.photos/seed/k7/400/300" class="img-fluid w-100 h-100 object-fit-cover hover-zoom" alt="Movement 7">
+                    </div>
+                    <div class="overflow-hidden rounded-3 mb-4 shadow-sm" style="height: 350px;">
+                        <img src="https://picsum.photos/seed/k8/400/600" class="img-fluid w-100 h-100 object-fit-cover hover-zoom" alt="Movement 8">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll to Top Button -->
+    <button onclick="scrollToTop()" id="backToTopBtn"
+        class="btn btn-primary bg-primary bg-opacity-10 text-primary border-0 position-fixed shadow-sm rounded-1"
+        style="bottom: 30px; right: 30px; z-index: 99; width: 45px; height: 45px; display: none; align-items: center; justify-content: center; transition: all 0.3s ease;">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script>
+        // Back to top button logic
+        let mybutton = document.getElementById("backToTopBtn");
+
+        window.onscroll = function () {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                mybutton.style.display = "flex";
+                mybutton.style.opacity = "1";
+            } else {
+                
+                mybutton.style.opacity = "0";
+                setTimeout(() => {
+                    if (mybutton.style.opacity === "0") {
+                        mybutton.style.display = "none";
+                    }
+                }, 300);
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Add hover effect to course cards via JS (optional, CSS transition already added)
+        document.querySelectorAll('.course-card').forEach(card => {
+            card.addEventListener('mouseenter', () => card.style.transform = 'translateY(-10px)');
+            card.addEventListener('mouseleave', () => card.style.transform = 'translateY(0)');
+        });
+    </script>
+</body>
+
+</html>
